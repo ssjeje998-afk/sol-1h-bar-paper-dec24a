@@ -1,5 +1,7 @@
 # Solana 1H Bar Paper — Momentum Rotation A
 
+Deterministic paper trading on hourly bars; no real funds.
+
 [![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 [![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/ssjeje998-afk/sol-1h-bar-paper-dec24a/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 [![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/ssjeje998-afk/sol-1h-bar-paper-dec24a/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
